@@ -8,6 +8,8 @@ Informational questions are relatively vague questions asking about generic phys
 
 > e.g. What is a scalar? / What is a vector?
 
+There are fairly few ways to word these questions, so they will be matched by a list of regexes.
+
 ## Knowledge-based
 
 Knowledge questions are asking for a piece of information that has a one-line answer.
